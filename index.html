@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2026 Archive — Diaz</title>
+<meta name="description" content="A personal archive of 2026, built from two phones and a mobile hotspot in West Java, Indonesia.">
+<style>
+  :root{--bg:#0b1020;--card:#141a30;--ink:#e8ecf8;--muted:#9aa6c7;--gold:#f2c14e;--line:#26305a}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:var(--bg);color:var(--ink);font-family:Georgia,'Times New Roman',serif;line-height:1.65}
+  header{padding:72px 24px 40px;text-align:center;background:radial-gradient(ellipse at 50% -20%,#26305a 0%,var(--bg) 65%)}
+  header .kicker{letter-spacing:.35em;text-transform:uppercase;font-size:12px;color:var(--gold);font-family:Helvetica,Arial,sans-serif}
+  header h1{font-size:clamp(40px,8vw,72px);font-weight:normal;margin:14px 0 10px}
+  header p{color:var(--muted);max-width:620px;margin:0 auto;font-style:italic}
+  .stats{display:flex;flex-wrap:wrap;gap:14px;justify-content:center;padding:28px 20px 8px}
+  .stat{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 22px;text-align:center;min-width:140px}
+  .stat b{display:block;font-size:28px;color:var(--gold);font-weight:normal}
+  .stat span{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-family:Helvetica,Arial,sans-serif}
+  main{max-width:760px;margin:0 auto;padding:36px 24px 20px}
+  .month{margin:44px 0 8px;font-family:Helvetica,Arial,sans-serif;font-size:13px;letter-spacing:.3em;text-transform:uppercase;color:var(--gold)}
+  .entry{border-left:2px solid var(--line);padding:6px 0 6px 24px;position:relative;margin-bottom:22px}
+  .entry::before{content:'';position:absolute;left:-7px;top:14px;width:12px;height:12px;border-radius:50%;background:var(--gold)}
+  .entry h3{font-size:21px;font-weight:normal;margin-bottom:4px}
+  .entry .tag{font-family:Helvetica,Arial,sans-serif;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+  .entry p{color:#c6cdea;margin-top:6px}
+  .entry a{color:var(--gold)}
+  section.solana{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px;margin:48px 0}
+  section.solana h2{font-weight:normal;font-size:26px;margin-bottom:8px}
+  section.solana p{color:#c6cdea}
+  section.solana code{background:#0b1020;border:1px solid var(--line);border-radius:8px;padding:2px 8px;font-size:13px;word-break:break-all}
+  #solana-result{margin-top:16px;font-family:Helvetica,Arial,sans-serif;font-size:14px;color:var(--muted)}
+  #solana-result b{color:var(--gold);font-weight:normal}
+  button{background:var(--gold);color:#141a30;border:none;border-radius:10px;padding:10px 20px;font-size:15px;cursor:pointer;font-family:Helvetica,Arial,sans-serif;margin-top:14px}
+  footer{text-align:center;color:var(--muted);padding:40px 24px 64px;font-style:italic}
+</style>
+</head>
+<body>
+<header>
+  <div class="kicker">Build Your 2026 Archive</div>
+  <h1>2026, From Two Phones</h1>
+  <p>I live in a small village in West Java, Indonesia. No PC, no home WiFi — two phones, a mobile hotspot, and an AI agent I work with every day. This is what the year looked like.</p>
+</header>
+
+<div class="stats">
+  <div class="stat"><b>33,800+</b><span>posts on X</span></div>
+  <div class="stat"><b>382</b><span>followers, growing</span></div>
+  <div class="stat"><b>44</b><span>builds decided</span></div>
+  <div class="stat"><b>1</b><span>first X Article</span></div>
+  <div class="stat"><b>0</b><span>private keys shared</span></div>
+</div>
+
+<main>
+  <div class="month">The year in entries</div>
+
+  <div class="entry">
+    <div class="tag">Building in public</div>
+    <h3>WarungKu Pi — a shop app for the Pi ecosystem</h3>
+    <p>A point-of-sale and debt-book app for small Indonesian warung shops, built and submitted to the Pi Next program (200,000 USDT pool). Demo complete, ecosystem listing in review. Every screen was designed and tested from a phone.</p>
+  </div>
+
+  <div class="entry">
+    <div class="tag">Hackathons</div>
+    <h3>Bytex Open-Source Trading Engine</h3>
+    <p>Four tracks in one build: a run report, an RSI-dip strategy, a Williams %R indicator, and sandbox integrations for Bybit and Gate — including a real-data backtest over 8,760 hourly BTC candles.</p>
+  </div>
+
+  <div class="entry">
+    <div class="tag">Hackathons</div>
+    <h3>OrbitCheck for Stellar Hacks</h3>
+    <p>A submission to Stellar Hacks: Full Orbit, built and kept editable through the extended deadline.</p>
+  </div>
+
+  <div class="entry">
+    <div class="tag">Agents</div>
+    <h3>TailCheck — a Solana token due-diligence agent</h3>
+    <p>An agent where every number cites its source. Written up on DEV in December, and the piece that taught me how much of this work is really about verifiable claims.</p>
+    <p><a href="https://dev.to/hawdiias/i-built-tailcheck-a-solana-token-due-diligence-agent-where-every-number-cites-its-source-26f4">Read it on DEV</a></p>
+  </div>
+
+  <div class="entry">
+    <div class="tag">Security</div>
+    <h3>Learning bug bounty, small first</h3>
+    <p>Started with small email-report programs instead of the giant ones. Two clean rounds on an event-ticketing platform, a headless API session-key flow mapped on a crypto payment gateway, IDOR checks between my own test accounts. No paid report yet — the method is the milestone.</p>
+  </div>
+
+  <div class="entry">
+    <div class="tag">Creator</div>
+    <h3>My first X Article</h3>
+    <p>On the last night of the year I published my first long-form Article: the task I hand to an AI agent every day, and the one I never will. Research and drafts, yes. Private keys and signatures, never.</p>
+    <p><a href="https://x.com/HawDias16/status/2138665593134047451">Read the Article</a></p>
+  </div>
+
+  <div class="entry">
+    <div class="tag">Life</div>
+    <h3>A motorbike, a lamp, and a warung</h3>
+    <p>2026 was also a Honda Beat on installments, a lamp that never sleeps in a sunless middle room, and sealing the floor gaps where rats got into the family shop. The archive would be lying without these.</p>
+  </div>
+
+  <section class="solana">
+    <h2>The Solana corner</h2>
+    <p>Part of my 2026 lives on Solana. This page reads my public wallet live from the chain — no backend, no API key, just JSON-RPC from your browser. The address is public; the keys never left my phone.</p>
+    <p style="margin-top:10px"><code>EJSv6UpcfKsTgsWrYtKL7zVqaH6Z3LvWfFweUqT9P7yZ</code></p>
+    <button id="solana-btn" type="button">Read my wallet from Solana</button>
+    <div id="solana-result">Not read yet. The button calls <b>getBalance</b> and <b>getSignaturesForAddress</b> on a public Solana RPC endpoint.</div>
+  </section>
+
+  <div class="month">What 2026 taught me</div>
+  <div class="entry">
+    <h3>Consistency beats luck</h3>
+    <p>Showing up every day, vetting before clicking, and keeping the final signature in my own hands. That is the whole archive, really. Everything above is just evidence.</p>
+  </div>
+</main>
+
+<footer>Built for the DEV New Year Challenge · Diaz · West Java, Indonesia</footer>
+
+<script>
+const WALLET = 'EJSv6UpcfKsTgsWrYtKL7zVqaH6Z3LvWfFweUqT9P7yZ';
+const RPC = 'https://api.mainnet-beta.solana.com';
+async function rpc(method, params) {
+  const r = await fetch(RPC, {
+    method: 'POST',
+    headers: { 'content-type': 'application/json' },
+    body: JSON.stringify({ jsonrpc: '2.0', id: 1, method, params })
+  });
+  const j = await r.json();
+  if (j.error) throw new Error(j.error.message || 'RPC error');
+  return j.result;
+}
+document.getElementById('solana-btn').addEventListener('click', async () => {
+  const out = document.getElementById('solana-result');
+  out.textContent = 'Reading from Solana mainnet...';
+  try {
+    const [balance, sigs] = await Promise.all([
+      rpc('getBalance', [WALLET]),
+      rpc('getSignaturesForAddress', [WALLET, { limit: 5 }])
+    ]);
+    const sol = (balance.value / 1e9).toFixed(6);
+    const latest = sigs && sigs.length
+      ? new Date(sigs[0].blockTime * 1000).toISOString().slice(0, 10)
+      : 'none found';
+    out.innerHTML = 'Balance: <b>' + sol + ' SOL</b> · Latest activity: <b>' + latest +
+      '</b> · Recent signatures read: <b>' + (sigs ? sigs.length : 0) + '</b>' +
+      '<br><a href="https://solscan.io/account/' + WALLET + '" style="color:var(--gold)">Verify on Solscan</a>';
+  } catch (e) {
+    out.textContent = 'RPC read failed (' + e.message + '). Public endpoints rate-limit sometimes — try again in a moment.';
+  }
+});
+</script>
+</body>
+</html>
